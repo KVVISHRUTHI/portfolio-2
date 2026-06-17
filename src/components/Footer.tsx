@@ -1,0 +1,27 @@
+export default function Footer() {
+  return (
+    <footer className="border-t border-slate-100 bg-white py-10">
+      <div className="max-w-4xl mx-auto px-6">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="flex items-center gap-6 text-sm text-slate-400">
+            <a href="#about" className="hover:text-primary-600 transition-colors">
+              About
+            </a>
+            <a href="#skills" className="hover:text-primary-600 transition-colors">
+              Skills
+            </a>
+            <a href="#projects" className="hover:text-primary-600 transition-colors">
+              Projects
+            </a>
+            <a href="#contact" className="hover:text-primary-600 transition-colors">
+              Contact
+            </a>
+          </div>
+          <p className="text-xs text-slate-400">
+            &copy; 2026 Vishruthi K V. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
